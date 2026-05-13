@@ -1,0 +1,46 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "SAMGYOPSAL",
+      "quantity": "2",
+      "unit_price": "194000",
+      "amount": "388000",
+      "vat_rate": null
+    },
+    {
+      "description": "SUL LUNG TANG",
+      "quantity": "1",
+      "unit_price": "75000",
+      "amount": "75000",
+      "vat_rate": null
+    },
+    {
+      "description": "MAKOLI",
+      "quantity": "1",
+      "unit_price": "100000",
+      "amount": "100000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "369000",
+    "vat_total": "38745",
+    "grand_total": "426195"
+  },
+  "_source": "cord-v2",
+  "_image_id": 28,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

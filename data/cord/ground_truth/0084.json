@@ -1,0 +1,39 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "Kroket",
+      "quantity": "1",
+      "unit_price": "12.000",
+      "amount": "12.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Arem Arem",
+      "quantity": "1",
+      "unit_price": "24.000",
+      "amount": "24.000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": null,
+    "vat_total": "0",
+    "grand_total": null
+  },
+  "_source": "cord-v2",
+  "_image_id": 84,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

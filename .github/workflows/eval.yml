@@ -1,0 +1,107 @@
+name: Evals
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Number of documents to evaluate (leave empty for all)"
+        required: false
+        default: ""
+      save_baseline:
+        description: "Save result as new baseline"
+        type: boolean
+        default: false
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    env:
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LANGCHAIN_TRACING_V2: "false"
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -e ".[dev]"
+
+      - name: Restore eval doc-cache
+        uses: actions/cache@v4
+        with:
+          path: evals/.eval_cache.json
+          key: eval-cache-${{ hashFiles('evals/.eval_cache.json') }}
+          restore-keys: |
+            eval-cache-
+
+      - name: Run evals
+        id: run_eval
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.limit }}" ]; then
+            ARGS="--limit ${{ github.event.inputs.limit }}"
+          fi
+          if [ "${{ github.event.inputs.save_baseline }}" = "true" ]; then
+            ARGS="$ARGS --baseline"
+          fi
+          python -m evals.run_eval $ARGS 2>&1 | tee eval_output.txt
+          # Extract the markdown report (lines after the first "## Eval report")
+          awk '/^## Eval report/,0' eval_output.txt > eval_summary.md
+
+      - name: Upload report artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-reports
+          path: evals/reports/
+
+      - name: Comment PR with eval summary
+        if: github.event_name == 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const summary = fs.readFileSync('eval_summary.md', 'utf8');
+
+            const marker = '<!-- eval-bot -->';
+            const body = `${marker}\n${summary}`;
+
+            const { data: comments } = await github.rest.issues.listComments({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+            });
+
+            const existing = comments.find(c => c.body.includes(marker));
+
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: existing.id,
+                body,
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                body,
+              });
+            }
+
+      - name: Commit baseline if requested
+        if: github.event.inputs.save_baseline == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add evals/reports/baseline.json
+          git diff --cached --quiet || git commit -m "chore: update eval baseline"
+          git push

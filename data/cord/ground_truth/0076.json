@@ -1,0 +1,25 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [],
+  "totals": {
+    "subtotal": null,
+    "vat_total": "0",
+    "grand_total": null
+  },
+  "_source": "cord-v2",
+  "_image_id": 76,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ],
+  "_skip": true
+}

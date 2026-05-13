@@ -1,0 +1,39 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "BASO TAHU",
+      "quantity": "1",
+      "unit_price": "43181",
+      "amount": "43181",
+      "vat_rate": null
+    },
+    {
+      "description": "ES JERUK",
+      "quantity": "1",
+      "unit_price": "13000",
+      "amount": "13000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "56181",
+    "vat_total": "5618",
+    "grand_total": "61799"
+  },
+  "_source": "cord-v2",
+  "_image_id": 95,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

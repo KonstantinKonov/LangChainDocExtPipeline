@@ -1,0 +1,53 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "(TA) NASI GRG TERI MEDAN",
+      "quantity": "4",
+      "unit_price": "165460",
+      "amount": "661840",
+      "vat_rate": null
+    },
+    {
+      "description": "(TA) BIHUN GORENG SEAFOOD",
+      "quantity": "1",
+      "unit_price": "40456",
+      "amount": "40456",
+      "vat_rate": null
+    },
+    {
+      "description": "(TA) KWETIAW SEAFOOD SIRAM",
+      "quantity": "1",
+      "unit_price": "42274",
+      "amount": "42274",
+      "vat_rate": null
+    },
+    {
+      "description": "(TA) NASI GORENG",
+      "quantity": "2",
+      "unit_price": "55456",
+      "amount": "110912",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "303646",
+    "vat_total": "30365",
+    "grand_total": "334000"
+  },
+  "_source": "cord-v2",
+  "_image_id": 51,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

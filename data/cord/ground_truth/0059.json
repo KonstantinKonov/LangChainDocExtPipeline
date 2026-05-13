@@ -1,0 +1,88 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "Tahu Isi",
+      "quantity": "2",
+      "unit_price": "78000",
+      "amount": "156000",
+      "vat_rate": null
+    },
+    {
+      "description": "Tea",
+      "quantity": "5",
+      "unit_price": "30000",
+      "amount": "150000",
+      "vat_rate": null
+    },
+    {
+      "description": "Kepiting 7-8.4ons - Chilly 0.7 1",
+      "quantity": "1",
+      "unit_price": "297490",
+      "amount": "297490",
+      "vat_rate": null
+    },
+    {
+      "description": "Udang Telur Asin - Regular",
+      "quantity": "1",
+      "unit_price": "47500",
+      "amount": "47500",
+      "vat_rate": null
+    },
+    {
+      "description": "Kailan 2 Rasa",
+      "quantity": "1",
+      "unit_price": "45000",
+      "amount": "45000",
+      "vat_rate": null
+    },
+    {
+      "description": "Mantau - 2 pcs",
+      "quantity": "1",
+      "unit_price": "25000",
+      "amount": "25000",
+      "vat_rate": null
+    },
+    {
+      "description": "Sweet Tea",
+      "quantity": "2",
+      "unit_price": "16000",
+      "amount": "32000",
+      "vat_rate": null
+    },
+    {
+      "description": "Nasi Putih",
+      "quantity": "7",
+      "unit_price": "42000",
+      "amount": "294000",
+      "vat_rate": null
+    },
+    {
+      "description": "Mantau - 3 pcs",
+      "quantity": "1",
+      "unit_price": "37500",
+      "amount": "37500",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "618490",
+    "vat_total": "61849",
+    "grand_total": "680500"
+  },
+  "_source": "cord-v2",
+  "_image_id": 59,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "XLB Org Pork 10x",
+      "quantity": "1",
+      "unit_price": "78000",
+      "amount": "78000",
+      "vat_rate": null
+    },
+    {
+      "description": "Sicito Babi",
+      "quantity": "1",
+      "unit_price": "65000",
+      "amount": "65000",
+      "vat_rate": null
+    },
+    {
+      "description": "Hotplate Tahu",
+      "quantity": "1",
+      "unit_price": "58000",
+      "amount": "58000",
+      "vat_rate": null
+    },
+    {
+      "description": "DF Fish Fillet Garlc",
+      "quantity": "1",
+      "unit_price": "108000",
+      "amount": "108000",
+      "vat_rate": null
+    },
+    {
+      "description": "LM Pork Belly",
+      "quantity": "1",
+      "unit_price": "88000",
+      "amount": "88000",
+      "vat_rate": null
+    },
+    {
+      "description": "Siew Mai",
+      "quantity": "1",
+      "unit_price": "38800",
+      "amount": "38800",
+      "vat_rate": null
+    },
+    {
+      "description": "Kwan Yin Cup",
+      "quantity": "5",
+      "unit_price": "50000",
+      "amount": "250000",
+      "vat_rate": null
+    },
+    {
+      "description": "Herbal Jelly",
+      "quantity": "1",
+      "unit_price": "38000",
+      "amount": "38000",
+      "vat_rate": null
+    },
+    {
+      "description": "Onde-Onde",
+      "quantity": "1",
+      "unit_price": "38000",
+      "amount": "38000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "561800",
+    "vat_total": "60394",
+    "grand_total": "664329"
+  },
+  "_source": "cord-v2",
+  "_image_id": 38,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

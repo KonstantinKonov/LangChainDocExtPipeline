@@ -1,0 +1,53 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "TAHU GORENG",
+      "quantity": "1",
+      "unit_price": "28000",
+      "amount": "28000",
+      "vat_rate": null
+    },
+    {
+      "description": "CAKWE",
+      "quantity": "1",
+      "unit_price": "17000",
+      "amount": "17000",
+      "vat_rate": null
+    },
+    {
+      "description": "PHO TAI CHIN(R)",
+      "quantity": "1",
+      "unit_price": "63000",
+      "amount": "63000",
+      "vat_rate": null
+    },
+    {
+      "description": "TEA",
+      "quantity": "1",
+      "unit_price": "11000",
+      "amount": "11000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "119000",
+    "vat_total": "12733",
+    "grand_total": "140063"
+  },
+  "_source": "cord-v2",
+  "_image_id": 94,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

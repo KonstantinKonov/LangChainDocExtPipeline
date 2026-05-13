@@ -1,0 +1,67 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "RedVelvet Cheese Slc",
+      "quantity": "1",
+      "unit_price": "38000",
+      "amount": "38000",
+      "vat_rate": null
+    },
+    {
+      "description": "Chicken Baked Rice",
+      "quantity": "1",
+      "unit_price": "55000",
+      "amount": "55000",
+      "vat_rate": null
+    },
+    {
+      "description": "Fish n Chips",
+      "quantity": "1",
+      "unit_price": "65000",
+      "amount": "65000",
+      "vat_rate": null
+    },
+    {
+      "description": "Mushroom Soup",
+      "quantity": "1",
+      "unit_price": "35000",
+      "amount": "35000",
+      "vat_rate": null
+    },
+    {
+      "description": "Chamomile",
+      "quantity": "1",
+      "unit_price": "25000",
+      "amount": "25000",
+      "vat_rate": null
+    },
+    {
+      "description": "Iced Tea",
+      "quantity": "1",
+      "unit_price": "20000",
+      "amount": "20000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "238000",
+    "vat_total": "25585",
+    "grand_total": "281435"
+  },
+  "_source": "cord-v2",
+  "_image_id": 14,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

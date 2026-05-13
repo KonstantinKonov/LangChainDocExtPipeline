@@ -1,0 +1,67 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "CHOCO PUFF",
+      "quantity": "1",
+      "unit_price": "29091",
+      "amount": "29091",
+      "vat_rate": null
+    },
+    {
+      "description": "CREAMY BEEF CLS FTC",
+      "quantity": "1",
+      "unit_price": "42727",
+      "amount": "42727",
+      "vat_rate": null
+    },
+    {
+      "description": "NEW ORIENTAL CHK RICE",
+      "quantity": "1",
+      "unit_price": "34545",
+      "amount": "34545",
+      "vat_rate": null
+    },
+    {
+      "description": "LIPTON PITCHER",
+      "quantity": "1",
+      "unit_price": "54545",
+      "amount": "54545",
+      "vat_rate": null
+    },
+    {
+      "description": "SC/P SUPER SUPREME",
+      "quantity": "1",
+      "unit_price": "47273",
+      "amount": "47273",
+      "vat_rate": null
+    },
+    {
+      "description": "CB/P BLACK PEPP BEEF",
+      "quantity": "1",
+      "unit_price": "48182",
+      "amount": "48182",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "256363",
+    "vat_total": "25637",
+    "grand_total": "282000"
+  },
+  "_source": "cord-v2",
+  "_image_id": 75,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

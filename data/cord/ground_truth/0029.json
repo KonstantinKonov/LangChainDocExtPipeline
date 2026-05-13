@@ -1,0 +1,67 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "COLD OCHA",
+      "quantity": "1",
+      "unit_price": "10909",
+      "amount": "10909",
+      "vat_rate": null
+    },
+    {
+      "description": "BCA PROMO",
+      "quantity": "1",
+      "unit_price": "54455",
+      "amount": "54455",
+      "vat_rate": null
+    },
+    {
+      "description": "SKEWERED SHUMAI",
+      "quantity": "1",
+      "unit_price": "12727",
+      "amount": "12727",
+      "vat_rate": null
+    },
+    {
+      "description": "SKEWERED TOFU ROLL",
+      "quantity": "1",
+      "unit_price": "12727",
+      "amount": "12727",
+      "vat_rate": null
+    },
+    {
+      "description": "EBI TEMPURA",
+      "quantity": "1",
+      "unit_price": "13636",
+      "amount": "13636",
+      "vat_rate": null
+    },
+    {
+      "description": "KITSUNE UDON (KIDS)",
+      "quantity": "1",
+      "unit_price": "28182",
+      "amount": "28182",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "132636",
+    "vat_total": "13264",
+    "grand_total": "145900"
+  },
+  "_source": "cord-v2",
+  "_image_id": 29,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

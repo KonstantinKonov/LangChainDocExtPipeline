@@ -1,0 +1,67 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "Goblin's Mace",
+      "quantity": "1",
+      "unit_price": "25000",
+      "amount": "25000",
+      "vat_rate": null
+    },
+    {
+      "description": "Mozarella Hot Dog",
+      "quantity": "2",
+      "unit_price": "38000",
+      "amount": "76000",
+      "vat_rate": null
+    },
+    {
+      "description": "Chili Pepper Croquette",
+      "quantity": "1",
+      "unit_price": "14000",
+      "amount": "14000",
+      "vat_rate": null
+    },
+    {
+      "description": "Cheese Croquette",
+      "quantity": "1",
+      "unit_price": "14000",
+      "amount": "14000",
+      "vat_rate": null
+    },
+    {
+      "description": "Plastik Amook",
+      "quantity": "1",
+      "unit_price": "0",
+      "amount": "0",
+      "vat_rate": null
+    },
+    {
+      "description": "Plastik Putih Take Away",
+      "quantity": "1",
+      "unit_price": "0",
+      "amount": "0",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "91000",
+    "vat_total": "0",
+    "grand_total": null
+  },
+  "_source": "cord-v2",
+  "_image_id": 17,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

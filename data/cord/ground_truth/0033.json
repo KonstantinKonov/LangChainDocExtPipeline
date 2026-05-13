@@ -1,0 +1,46 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "GRILLED BABY POTATO (R",
+      "quantity": "1",
+      "unit_price": "50500",
+      "amount": "50500",
+      "vat_rate": null
+    },
+    {
+      "description": "HOT TUNA",
+      "quantity": "1",
+      "unit_price": "67000",
+      "amount": "67000",
+      "vat_rate": null
+    },
+    {
+      "description": "HOT TUNA",
+      "quantity": "1",
+      "unit_price": "67000",
+      "amount": "67000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "117500",
+    "vat_total": "19557",
+    "grand_total": "148127"
+  },
+  "_source": "cord-v2",
+  "_image_id": 33,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

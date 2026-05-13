@@ -1,0 +1,39 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "SALMON PESTO",
+      "quantity": "1",
+      "unit_price": "85500",
+      "amount": "85500",
+      "vat_rate": null
+    },
+    {
+      "description": "SALMON PESTO",
+      "quantity": "1",
+      "unit_price": "85500",
+      "amount": "85500",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "85500",
+    "vat_total": "18126",
+    "grand_total": "113886"
+  },
+  "_source": "cord-v2",
+  "_image_id": 31,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "J.STB PROMO",
+      "quantity": "1",
+      "unit_price": "17500",
+      "amount": "17500",
+      "vat_rate": null
+    },
+    {
+      "description": "Y.B.BAT",
+      "quantity": "1",
+      "unit_price": "46000",
+      "amount": "46000",
+      "vat_rate": null
+    },
+    {
+      "description": "Y.BASO PROM",
+      "quantity": "1",
+      "unit_price": "27500",
+      "amount": "27500",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "91000",
+    "vat_total": "0",
+    "grand_total": "91000"
+  },
+  "_source": "cord-v2",
+  "_image_id": 1,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

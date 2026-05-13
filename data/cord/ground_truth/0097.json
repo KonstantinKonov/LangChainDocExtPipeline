@@ -1,0 +1,46 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "BUBUR GO",
+      "quantity": "2",
+      "unit_price": "40.000",
+      "amount": "80.000",
+      "vat_rate": null
+    },
+    {
+      "description": "PUYUH GO",
+      "quantity": "1",
+      "unit_price": "6.000",
+      "amount": "6.000",
+      "vat_rate": null
+    },
+    {
+      "description": "SATE ATI GO",
+      "quantity": "3",
+      "unit_price": "9.000",
+      "amount": "27.000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "55.000",
+    "vat_total": "0",
+    "grand_total": "55.000"
+  },
+  "_source": "cord-v2",
+  "_image_id": 97,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

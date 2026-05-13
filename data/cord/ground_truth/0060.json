@@ -1,0 +1,39 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "Topping Milo Sparkle (untuk 1 Po rsi)",
+      "quantity": "1",
+      "unit_price": "1.250",
+      "amount": "1.250",
+      "vat_rate": null
+    },
+    {
+      "description": "Bola Ubi Mini Original (14 Pcs )",
+      "quantity": "1",
+      "unit_price": "25.000",
+      "amount": "25.000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "26.250",
+    "vat_total": "0",
+    "grand_total": "26.250"
+  },
+  "_source": "cord-v2",
+  "_image_id": 60,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

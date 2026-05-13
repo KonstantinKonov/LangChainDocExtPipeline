@@ -1,0 +1,60 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "cashew nuts chkn",
+      "quantity": "1",
+      "unit_price": "64500",
+      "amount": "64500",
+      "vat_rate": null
+    },
+    {
+      "description": "garlic pepper beef",
+      "quantity": "1",
+      "unit_price": "79500",
+      "amount": "79500",
+      "vat_rate": null
+    },
+    {
+      "description": "red curry beef",
+      "quantity": "1",
+      "unit_price": "69500",
+      "amount": "69500",
+      "vat_rate": null
+    },
+    {
+      "description": "phad thai",
+      "quantity": "1",
+      "unit_price": "64500",
+      "amount": "64500",
+      "vat_rate": null
+    },
+    {
+      "description": "steamed rice",
+      "quantity": "4",
+      "unit_price": "47600",
+      "amount": "190400",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "325600",
+    "vat_total": "34351",
+    "grand_total": "377859"
+  },
+  "_source": "cord-v2",
+  "_image_id": 20,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

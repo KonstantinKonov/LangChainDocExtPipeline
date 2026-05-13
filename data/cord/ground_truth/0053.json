@@ -1,0 +1,46 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "Pecel Komplit + Nasi",
+      "quantity": "1",
+      "unit_price": "42.000",
+      "amount": "42.000",
+      "vat_rate": null
+    },
+    {
+      "description": "SOTO KUDUS",
+      "quantity": "1",
+      "unit_price": "47.000",
+      "amount": "47.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Mineral Water",
+      "quantity": "2",
+      "unit_price": "18.000",
+      "amount": "36.000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "107.000",
+    "vat_total": "11.235",
+    "grand_total": "123.585"
+  },
+  "_source": "cord-v2",
+  "_image_id": 53,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

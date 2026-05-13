@@ -1,0 +1,39 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "AMBUSH DBL CHS",
+      "quantity": "4",
+      "unit_price": "60000",
+      "amount": "240000",
+      "vat_rate": null
+    },
+    {
+      "description": "AMBUSH CHS BUR",
+      "quantity": "10",
+      "unit_price": "100000",
+      "amount": "1000000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "160000",
+    "vat_total": "16000",
+    "grand_total": "176000"
+  },
+  "_source": "cord-v2",
+  "_image_id": 19,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

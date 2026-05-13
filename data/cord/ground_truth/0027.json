@@ -1,0 +1,39 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "PKT AYAM",
+      "quantity": "1",
+      "unit_price": "33000",
+      "amount": "33000",
+      "vat_rate": null
+    },
+    {
+      "description": "GULAI OTAK",
+      "quantity": "1",
+      "unit_price": "23000",
+      "amount": "23000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "56000",
+    "vat_total": "5600",
+    "grand_total": "61600"
+  },
+  "_source": "cord-v2",
+  "_image_id": 27,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

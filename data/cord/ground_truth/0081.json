@@ -1,0 +1,46 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "3002-Kyoto Choco Mochi",
+      "quantity": "1",
+      "unit_price": "28.000",
+      "amount": "28.000",
+      "vat_rate": null
+    },
+    {
+      "description": "1001-Choco Bun",
+      "quantity": "1",
+      "unit_price": "22.000",
+      "amount": "22.000",
+      "vat_rate": null
+    },
+    {
+      "description": "6001-Plastic Bag Small",
+      "quantity": "1",
+      "unit_price": "0",
+      "amount": "0",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "50.000",
+    "vat_total": "0",
+    "grand_total": "50.000"
+  },
+  "_source": "cord-v2",
+  "_image_id": 81,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

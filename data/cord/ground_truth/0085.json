@@ -1,0 +1,102 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "Nasi Putih",
+      "quantity": "3",
+      "unit_price": "30.000",
+      "amount": "90.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Nasi Tambah",
+      "quantity": "1",
+      "unit_price": "7.000",
+      "amount": "7.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Ayam Pop",
+      "quantity": "2",
+      "unit_price": "40.000",
+      "amount": "80.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Samabal SP",
+      "quantity": "1",
+      "unit_price": "11.000",
+      "amount": "11.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Sambal Gabus Asin Cb",
+      "quantity": "1",
+      "unit_price": "18.000",
+      "amount": "18.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Kerupuk Kuah",
+      "quantity": "1",
+      "unit_price": "15.000",
+      "amount": "15.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Ikan Bawal Besa",
+      "quantity": "1",
+      "unit_price": "28.500",
+      "amount": "28.500",
+      "vat_rate": null
+    },
+    {
+      "description": "Telur Dadar",
+      "quantity": "1",
+      "unit_price": "10.000",
+      "amount": "10.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Teh Es",
+      "quantity": "1",
+      "unit_price": "7.000",
+      "amount": "7.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Teh Manis",
+      "quantity": "1",
+      "unit_price": "9.000",
+      "amount": "9.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Es Batu",
+      "quantity": "1",
+      "unit_price": "4.000",
+      "amount": "4.000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "179.500",
+    "vat_total": "17.950",
+    "grand_total": "197.450"
+  },
+  "_source": "cord-v2",
+  "_image_id": 85,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "ICE BLACKCOFFE",
+      "quantity": "2",
+      "unit_price": "82000",
+      "amount": "164000",
+      "vat_rate": null
+    },
+    {
+      "description": "AVOCADO COFFEE",
+      "quantity": "1",
+      "unit_price": "61000",
+      "amount": "61000",
+      "vat_rate": null
+    },
+    {
+      "description": "CHIKEN KATSU FF",
+      "quantity": "1",
+      "unit_price": "51000",
+      "amount": "51000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "194000",
+    "vat_total": "0",
+    "grand_total": "174600"
+  },
+  "_source": "cord-v2",
+  "_image_id": 4,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "BLACKCURRANT",
+      "quantity": "1",
+      "unit_price": "32000",
+      "amount": "32000",
+      "vat_rate": null
+    },
+    {
+      "description": "SPRITE",
+      "quantity": "1",
+      "unit_price": "32000",
+      "amount": "32000",
+      "vat_rate": null
+    },
+    {
+      "description": "GRILLED CALAMARI",
+      "quantity": "1",
+      "unit_price": "85000",
+      "amount": "85000",
+      "vat_rate": null
+    },
+    {
+      "description": "DINE FOR 2",
+      "quantity": "1",
+      "unit_price": "129000",
+      "amount": "129000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "278000",
+    "vat_total": "30024",
+    "grand_total": "330264"
+  },
+  "_source": "cord-v2",
+  "_image_id": 74,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

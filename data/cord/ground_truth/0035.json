@@ -1,0 +1,53 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "TWIST DONUT",
+      "quantity": "2",
+      "unit_price": "18000",
+      "amount": "36000",
+      "vat_rate": null
+    },
+    {
+      "description": "BANANA DONUT",
+      "quantity": "1",
+      "unit_price": "11000",
+      "amount": "11000",
+      "vat_rate": null
+    },
+    {
+      "description": "CREAMCHEESE BREAD",
+      "quantity": "1",
+      "unit_price": "13000",
+      "amount": "13000",
+      "vat_rate": null
+    },
+    {
+      "description": "FRANKFRUT SAUSAGE ROLL",
+      "quantity": "1",
+      "unit_price": "12000",
+      "amount": "12000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "54000",
+    "vat_total": "0",
+    "grand_total": "54000"
+  },
+  "_source": "cord-v2",
+  "_image_id": 35,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

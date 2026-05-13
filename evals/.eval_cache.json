@@ -1,0 +1,3885 @@
+{
+  "0015": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "XXI caf\u00e9",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Lemon Tea (L)",
+          "quantity": "1",
+          "unit_price": "25000",
+          "amount": "25000",
+          "vat_rate": null
+        },
+        {
+          "description": "Caramel Small",
+          "quantity": "1",
+          "unit_price": "38000",
+          "amount": "38000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "63.000",
+        "vat_total": "0",
+        "grand_total": "63.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 63000 != subtotal 63.000 (diff=62937.000)"
+      ]
+    },
+    "error": null
+  },
+  "0014": {
+    "invoice": null,
+    "error": "Error code: 402 - {'error': {'code': 'INSUFFICIENT_BALANCE', 'message': '\u041d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u0441\u0440\u0435\u0434\u0441\u0442\u0432. \u0422\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044f: 59.40 \u20bd, \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u043e: 51.83 \u20bd (\u0431\u0430\u043b\u0430\u043d\u0441: 375.80 \u20bd, \u0437\u0430\u0440\u0435\u0437\u0435\u0440\u0432\u0438\u0440\u043e\u0432\u0430\u043d\u043e: 323.97 \u20bd). \u041f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430, \u043f\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435 \u0431\u0430\u043b\u0430\u043d\u0441.'}, 'trace_id': '663a553a-20f9-4983-9ead-78f694d589b5'}"
+  },
+  "0002": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "JASMINE MT ( L )",
+          "quantity": "1",
+          "unit_price": "24000",
+          "amount": "24000",
+          "vat_rate": null
+        },
+        {
+          "description": "COCONUT JELLY ( L )",
+          "quantity": "1",
+          "unit_price": "4000",
+          "amount": "4000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "28000",
+        "vat_total": "0",
+        "grand_total": "28000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0001": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "SAMS",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "J.STB PROMO",
+          "quantity": "1",
+          "unit_price": "17500",
+          "amount": "17500",
+          "vat_rate": null
+        },
+        {
+          "description": "Y.B.BAT",
+          "quantity": "1",
+          "unit_price": "46000",
+          "amount": "46000",
+          "vat_rate": null
+        },
+        {
+          "description": "Y.BASO PROM",
+          "quantity": "1",
+          "unit_price": "27500",
+          "amount": "27500",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "91000",
+        "vat_total": "0",
+        "grand_total": "91000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0009": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Bumbu Kaldu Ayam",
+          "quantity": "1",
+          "unit_price": "36000",
+          "amount": "36000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "36000",
+        "vat_total": "0",
+        "grand_total": "36000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0008": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "[REG] BLACK SAKURA",
+          "quantity": "1",
+          "unit_price": "45455",
+          "amount": "45455",
+          "vat_rate": "0.1"
+        },
+        {
+          "description": "COOKIE DOH SAUCES",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": "0.1"
+        },
+        {
+          "description": "NATA DE COCO",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "45455",
+        "vat_total": "4545",
+        "grand_total": "50000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0003": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Dynamic Bakery & Cake",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "DONAT GULA",
+          "quantity": "1",
+          "unit_price": "11000",
+          "amount": "11000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "11000",
+        "vat_total": "0",
+        "grand_total": "11000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0010": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Auntie Anne's",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "CINNAMON SUGAR",
+          "quantity": "1",
+          "unit_price": "17000",
+          "amount": "17000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "17000",
+        "vat_total": "0",
+        "grand_total": "17000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0016": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "[LG] BLACK SAKURA",
+          "quantity": "1",
+          "unit_price": "59091",
+          "amount": "59091",
+          "vat_rate": "0.1"
+        },
+        {
+          "description": "LONGAN",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": "0.1"
+        },
+        {
+          "description": "ROASTED ALMOND",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": "0.1"
+        },
+        {
+          "description": "MANGGO",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": "0.1"
+        },
+        {
+          "description": "MINERAL WATER (bundling) 5k",
+          "quantity": "1",
+          "unit_price": "4545",
+          "amount": "4545",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "63636",
+        "vat_total": "6364",
+        "grand_total": "70000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0004": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "ICE BLACKCOFFE",
+          "quantity": "2",
+          "unit_price": "41000",
+          "amount": "82000",
+          "vat_rate": null
+        },
+        {
+          "description": "AVOCADO COFFEE",
+          "quantity": "1",
+          "unit_price": "61000",
+          "amount": "61000",
+          "vat_rate": null
+        },
+        {
+          "description": "CHIKEN KATSU FF",
+          "quantity": "1",
+          "unit_price": "51000",
+          "amount": "51000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "194000",
+        "vat_total": "0",
+        "grand_total": "174600"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 194000 != grand_total 174600 (diff=19400)"
+      ]
+    },
+    "error": null
+  },
+  "0017": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Samjin Amook",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Goblin's Mace",
+          "quantity": "1",
+          "unit_price": "25000",
+          "amount": "25000",
+          "vat_rate": null
+        },
+        {
+          "description": "Mozarella Hot Dog",
+          "quantity": "2",
+          "unit_price": "19000",
+          "amount": "38000",
+          "vat_rate": null
+        },
+        {
+          "description": "Chili Pepper Croquette",
+          "quantity": "1",
+          "unit_price": "14000",
+          "amount": "14000",
+          "vat_rate": null
+        },
+        {
+          "description": "Cheese Croquette",
+          "quantity": "1",
+          "unit_price": "14000",
+          "amount": "14000",
+          "vat_rate": null
+        },
+        {
+          "description": "Plastik Amook",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        },
+        {
+          "description": "Plastik Putih Take Away",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "91000",
+        "vat_total": "0",
+        "grand_total": "91000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0011": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "BANABERRY FRESH CREAM CAK",
+          "quantity": "1",
+          "unit_price": "230000",
+          "amount": "230000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "230000",
+        "vat_total": "0",
+        "grand_total": "230000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0000": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "CGV Cinemas",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "TICKET CP",
+          "quantity": "2",
+          "unit_price": "60000",
+          "amount": "60000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "60.000",
+        "vat_total": "5.455",
+        "grand_total": "60.000"
+      },
+      "confidence": 0.5,
+      "needs_review_reasons": [
+        "line_items sum 60000 != subtotal 60.000 (diff=59940.000)",
+        "subtotal+vat 65.455 != grand_total 60.000 (diff=5.455)"
+      ]
+    },
+    "error": null
+  },
+  "0018": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Propolis Cair 1",
+          "quantity": "1",
+          "unit_price": "156000",
+          "amount": "156000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "156000",
+        "vat_total": "0",
+        "grand_total": "156000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0012": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "0571-1854 BLUS WANITA",
+          "quantity": "1",
+          "unit_price": "120000",
+          "amount": "120000",
+          "vat_rate": "0"
+        },
+        {
+          "description": "1002-0060 SHOPPING BAG",
+          "quantity": "1",
+          "unit_price": "880",
+          "amount": "0",
+          "vat_rate": "1"
+        }
+      ],
+      "totals": {
+        "subtotal": "120000",
+        "vat_total": "0",
+        "grand_total": "120000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0013": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "A FUNG",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "BASO KUAH",
+          "quantity": "1",
+          "unit_price": "43636",
+          "amount": "43636",
+          "vat_rate": "0.1"
+        },
+        {
+          "description": "A.MINERAL GELAS",
+          "quantity": "1",
+          "unit_price": "3000",
+          "amount": "3000",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "46636",
+        "vat_total": "4664",
+        "grand_total": "51300"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0019": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "AMBUSH DBL CHS",
+          "quantity": "4",
+          "unit_price": "15000",
+          "amount": "60000",
+          "vat_rate": null
+        },
+        {
+          "description": "AMBUSH CHS BUR",
+          "quantity": "10",
+          "unit_price": "10000",
+          "amount": "100000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "160000",
+        "vat_total": "16000",
+        "grand_total": "176000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0005": {
+    "invoice": null,
+    "error": "Error code: 402 - {'error': {'code': 'INSUFFICIENT_BALANCE', 'message': '\u041d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u0441\u0440\u0435\u0434\u0441\u0442\u0432. \u0422\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044f: 132.90 \u20bd, \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u043e: 117.70 \u20bd (\u0431\u0430\u043b\u0430\u043d\u0441: 373.73 \u20bd, \u0437\u0430\u0440\u0435\u0437\u0435\u0440\u0432\u0438\u0440\u043e\u0432\u0430\u043d\u043e: 256.03 \u20bd). \u041f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430, \u043f\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435 \u0431\u0430\u043b\u0430\u043d\u0441.'}, 'trace_id': 'c4f4c68c-44d6-446a-89ca-a40ef533e575'}"
+  },
+  "0007": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Kupon 15",
+          "quantity": "1",
+          "unit_price": "100000",
+          "amount": "100000",
+          "vat_rate": null
+        },
+        {
+          "description": "ADD CHICKEN BOX",
+          "quantity": "1",
+          "unit_price": "909",
+          "amount": "909",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "100909",
+        "vat_total": "10091",
+        "grand_total": "111000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0006": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Tous Les Jours",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "EGG TART",
+          "quantity": "1",
+          "unit_price": "13000",
+          "amount": "13000",
+          "vat_rate": null
+        },
+        {
+          "description": "CHOCO CUSTARD PASTRY",
+          "quantity": "2",
+          "unit_price": "12000",
+          "amount": "24000",
+          "vat_rate": null
+        },
+        {
+          "description": "REDBEAN BREAD",
+          "quantity": "1",
+          "unit_price": "9000",
+          "amount": "9000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "46000",
+        "vat_total": "0",
+        "grand_total": "46000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0037": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Popcorn Salt (S)",
+          "quantity": "1",
+          "unit_price": "20000",
+          "amount": "20000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "20.000",
+        "vat_total": "0",
+        "grand_total": "20.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 20000 != subtotal 20.000 (diff=19980.000)"
+      ]
+    },
+    "error": null
+  },
+  "0060": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Topping Milo Sparkle (untuk 1 Porsi)",
+          "quantity": "1",
+          "unit_price": "1250",
+          "amount": "1250",
+          "vat_rate": null
+        },
+        {
+          "description": "Bola Ubi Mini Original (14 Pcs)",
+          "quantity": "2",
+          "unit_price": "12500",
+          "amount": "25000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "26.250",
+        "vat_total": "0",
+        "grand_total": "26.250"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 26250 != subtotal 26.250 (diff=26223.750)"
+      ]
+    },
+    "error": null
+  },
+  "0080": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "CA PHE",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Viet Milk Coffee +Ice +M",
+          "quantity": "1",
+          "unit_price": "25000",
+          "amount": "25000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "25.000",
+        "vat_total": "0",
+        "grand_total": "25.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 25000 != subtotal 25.000 (diff=24975.000)"
+      ]
+    },
+    "error": null
+  },
+  "0036": {
+    "invoice": null,
+    "error": "Error code: 402 - {'error': {'code': 'INSUFFICIENT_BALANCE', 'message': '\u041d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u0441\u0440\u0435\u0434\u0441\u0442\u0432. \u0422\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044f: 157.96 \u20bd, \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u043e: 113.37 \u20bd (\u0431\u0430\u043b\u0430\u043d\u0441: 372.83 \u20bd, \u0437\u0430\u0440\u0435\u0437\u0435\u0440\u0432\u0438\u0440\u043e\u0432\u0430\u043d\u043e: 259.46 \u20bd). \u041f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430, \u043f\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435 \u0431\u0430\u043b\u0430\u043d\u0441.'}, 'trace_id': '948f24aa-d913-4e11-93f7-53c3c7822eb4'}"
+  },
+  "0081": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "3002-Kyoto Choco Mochi",
+          "quantity": "2",
+          "unit_price": "14000",
+          "amount": "28000",
+          "vat_rate": null
+        },
+        {
+          "description": "1001-Choco Bun",
+          "quantity": "1",
+          "unit_price": "22000",
+          "amount": "22000",
+          "vat_rate": null
+        },
+        {
+          "description": "6001-Plastic Bag Small",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "50.000",
+        "vat_total": "0",
+        "grand_total": "50.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 50000 != subtotal 50.000 (diff=49950.000)"
+      ]
+    },
+    "error": null
+  },
+  "0082": {
+    "invoice": null,
+    "error": "Error code: 402 - {'error': {'code': 'INSUFFICIENT_BALANCE', 'message': '\u041d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u0441\u0440\u0435\u0434\u0441\u0442\u0432. \u0422\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044f: 47.47 \u20bd, \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u043e: 9.38 \u20bd (\u0431\u0430\u043b\u0430\u043d\u0441: 372.77 \u20bd, \u0437\u0430\u0440\u0435\u0437\u0435\u0440\u0432\u0438\u0440\u043e\u0432\u0430\u043d\u043e: 363.39 \u20bd). \u041f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430, \u043f\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435 \u0431\u0430\u043b\u0430\u043d\u0441.'}, 'trace_id': '9a121463-0e59-44b4-b953-642de536ad37'}"
+  },
+  "0061": {
+    "invoice": null,
+    "error": "Error code: 402 - {'error': {'code': 'INSUFFICIENT_BALANCE', 'message': '\u041d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u0441\u0440\u0435\u0434\u0441\u0442\u0432. \u0422\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044f: 23.69 \u20bd, \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u043e: 9.38 \u20bd (\u0431\u0430\u043b\u0430\u043d\u0441: 372.77 \u20bd, \u0437\u0430\u0440\u0435\u0437\u0435\u0440\u0432\u0438\u0440\u043e\u0432\u0430\u043d\u043e: 363.39 \u20bd). \u041f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430, \u043f\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435 \u0431\u0430\u043b\u0430\u043d\u0441.'}, 'trace_id': 'f3a9224f-8794-43b4-8789-445a4fb5abc4'}"
+  },
+  "0039": {
+    "invoice": null,
+    "error": "Error code: 402 - {'error': {'code': 'INSUFFICIENT_BALANCE', 'message': '\u041d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u0441\u0440\u0435\u0434\u0441\u0442\u0432. \u0422\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044f: 28.53 \u20bd, \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u043e: 9.38 \u20bd (\u0431\u0430\u043b\u0430\u043d\u0441: 372.77 \u20bd, \u0437\u0430\u0440\u0435\u0437\u0435\u0440\u0432\u0438\u0440\u043e\u0432\u0430\u043d\u043e: 363.39 \u20bd). \u041f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430, \u043f\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435 \u0431\u0430\u043b\u0430\u043d\u0441.'}, 'trace_id': '020fb6cd-3cfd-42d3-9bd1-82e6d3cb949c'}"
+  },
+  "0083": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "COOKIES AND CREAM",
+          "quantity": "1",
+          "unit_price": "20909",
+          "amount": "20909",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "20.909",
+        "vat_total": "2.091",
+        "grand_total": "23.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 20909 != subtotal 20.909 (diff=20888.091)"
+      ]
+    },
+    "error": null
+  },
+  "0062": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "XXI caf\u00e9",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "XXI Java Tea (M)",
+          "quantity": "1",
+          "unit_price": "18000",
+          "amount": "18000",
+          "vat_rate": null
+        },
+        {
+          "description": "Combo 2",
+          "quantity": "1",
+          "unit_price": "30000",
+          "amount": "30000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "48.000",
+        "vat_total": "0",
+        "grand_total": "48.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 48000 != subtotal 48.000 (diff=47952.000)"
+      ]
+    },
+    "error": null
+  },
+  "0059": {
+    "invoice": null,
+    "error": "Error code: 402 - {'error': {'code': 'INSUFFICIENT_BALANCE', 'message': '\u041d\u0435\u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u0441\u0440\u0435\u0434\u0441\u0442\u0432. \u0422\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044f: 321.29 \u20bd, \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u043e: 137.21 \u20bd (\u0431\u0430\u043b\u0430\u043d\u0441: 372.24 \u20bd, \u0437\u0430\u0440\u0435\u0437\u0435\u0440\u0432\u0438\u0440\u043e\u0432\u0430\u043d\u043e: 235.03 \u20bd). \u041f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430, \u043f\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435 \u0431\u0430\u043b\u0430\u043d\u0441.'}, 'trace_id': '88d18bbe-42f4-4bef-b332-7eb173ebf151'}"
+  },
+  "0040": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Snack Lestari All",
+          "quantity": "2",
+          "unit_price": "27000",
+          "amount": "54000",
+          "vat_rate": null
+        },
+        {
+          "description": "Bakery Aneka Sisir banana, Pizza, yoko, Marmer, Daging, abon, keju, cokelat, dll",
+          "quantity": "2",
+          "unit_price": "7000",
+          "amount": "14000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "68000",
+        "vat_total": "0",
+        "grand_total": "68000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0063": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Kopi Di Bawah Tangga",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Kopi Susu Kampung. Ice",
+          "quantity": "1",
+          "unit_price": "19000",
+          "amount": "19000",
+          "vat_rate": null
+        },
+        {
+          "description": "Kopi Susu Kampung. Ice",
+          "quantity": "2",
+          "unit_price": "19000",
+          "amount": "38000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "57.000",
+        "vat_total": "0",
+        "grand_total": "57.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 57000 != subtotal 57.000 (diff=56943.000)"
+      ]
+    },
+    "error": null
+  },
+  "0084": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Kroket",
+          "quantity": "1",
+          "unit_price": "12000",
+          "amount": "12000",
+          "vat_rate": "0.1"
+        },
+        {
+          "description": "Arem Arem",
+          "quantity": "2",
+          "unit_price": "12000",
+          "amount": "24000",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "36.000",
+        "vat_total": "3.600",
+        "grand_total": "39.600"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 36000 != subtotal 36.000 (diff=35964.000)"
+      ]
+    },
+    "error": null
+  },
+  "0041": {
+    "invoice": null,
+    "error": "1 validation error for _LineItemsWrapper\n  Invalid JSON: EOF while parsing a string at line 55 column 7 [type=json_invalid, input_value='{\\n  \"items\": [\\n    {\\n...\"quantity\": 1,\\n      \"', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid"
+  },
+  "0020": {
+    "invoice": null,
+    "error": "1 validation error for _LineItemsWrapper\n  Invalid JSON: EOF while parsing a string at line 18 column 7 [type=json_invalid, input_value='{\\n  \"items\": [\\n    {\\n...n    },\\n    {\\n      \"', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid"
+  },
+  "0085": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Nasi Putih",
+          "quantity": "3",
+          "unit_price": "10000",
+          "amount": "30000",
+          "vat_rate": null
+        },
+        {
+          "description": "Nasi Tambah",
+          "quantity": "1",
+          "unit_price": "7000",
+          "amount": "7000",
+          "vat_rate": null
+        },
+        {
+          "description": "Ayam Pop",
+          "quantity": "2",
+          "unit_price": "20000",
+          "amount": "40000",
+          "vat_rate": null
+        },
+        {
+          "description": "Samabal SP",
+          "quantity": "1",
+          "unit_price": "11000",
+          "amount": "11000",
+          "vat_rate": null
+        },
+        {
+          "description": "Sambal Gabus Asin Cb",
+          "quantity": "1",
+          "unit_price": "18000",
+          "amount": "18000",
+          "vat_rate": null
+        },
+        {
+          "description": "Kerupuk Kuah",
+          "quantity": "1",
+          "unit_price": "15000",
+          "amount": "15000",
+          "vat_rate": null
+        },
+        {
+          "description": "Ikan Bawal Besa",
+          "quantity": "1",
+          "unit_price": "28500",
+          "amount": "28500",
+          "vat_rate": null
+        },
+        {
+          "description": "Telur Dadar",
+          "quantity": "1",
+          "unit_price": "10000",
+          "amount": "10000",
+          "vat_rate": null
+        },
+        {
+          "description": "Teh Es",
+          "quantity": "1",
+          "unit_price": "7000",
+          "amount": "7000",
+          "vat_rate": null
+        },
+        {
+          "description": "Teh Manis",
+          "quantity": "1",
+          "unit_price": "9000",
+          "amount": "9000",
+          "vat_rate": null
+        },
+        {
+          "description": "Es Batu",
+          "quantity": "1",
+          "unit_price": "4000",
+          "amount": "4000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "179.500",
+        "vat_total": "17.950",
+        "grand_total": "197.450"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 179500 != subtotal 179.500 (diff=179320.500)"
+      ]
+    },
+    "error": null
+  },
+  "0038": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "XLB Org Pork 10x",
+          "quantity": "1",
+          "unit_price": "78000",
+          "amount": "78000",
+          "vat_rate": null
+        },
+        {
+          "description": "Sicito Babi",
+          "quantity": "1",
+          "unit_price": "65000",
+          "amount": "65000",
+          "vat_rate": null
+        },
+        {
+          "description": "Hotplate Tahu",
+          "quantity": "1",
+          "unit_price": "58000",
+          "amount": "58000",
+          "vat_rate": null
+        },
+        {
+          "description": "DF Fish Fillet Garlic",
+          "quantity": "1",
+          "unit_price": "108000",
+          "amount": "108000",
+          "vat_rate": null
+        },
+        {
+          "description": "LM Pork Belly",
+          "quantity": "1",
+          "unit_price": "88000",
+          "amount": "88000",
+          "vat_rate": null
+        },
+        {
+          "description": "Siew Mai",
+          "quantity": "1",
+          "unit_price": "38800",
+          "amount": "38800",
+          "vat_rate": null
+        },
+        {
+          "description": "Kwan Yin Cup",
+          "quantity": "5",
+          "unit_price": "10000",
+          "amount": "50000",
+          "vat_rate": null
+        },
+        {
+          "description": "Herbal Jelly",
+          "quantity": "1",
+          "unit_price": "38000",
+          "amount": "38000",
+          "vat_rate": null
+        },
+        {
+          "description": "Onde-Onde",
+          "quantity": "1",
+          "unit_price": "38000",
+          "amount": "38000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "561800",
+        "vat_total": "60394",
+        "grand_total": "664329"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 622194 != grand_total 664329 (diff=42135)"
+      ]
+    },
+    "error": null
+  },
+  "0064": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "SINGLE SCOOP",
+          "quantity": "1",
+          "unit_price": "16000",
+          "amount": "16000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "16.000",
+        "vat_total": "0",
+        "grand_total": "16.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 16000 != subtotal 16.000 (diff=15984.000)"
+      ]
+    },
+    "error": null
+  },
+  "0086": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "BreadLife",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Chcezemania",
+          "quantity": "1",
+          "unit_price": "9500",
+          "amount": "9500",
+          "vat_rate": null
+        },
+        {
+          "description": "Mamamia",
+          "quantity": "1",
+          "unit_price": "12500",
+          "amount": "12500",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "22000",
+        "vat_total": "0",
+        "grand_total": "22000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0021": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "NASI GOR SFD TLR",
+          "quantity": "1",
+          "unit_price": "35000",
+          "amount": "35000",
+          "vat_rate": null
+        },
+        {
+          "description": "ES TEH TAWAR",
+          "quantity": "1",
+          "unit_price": "3000",
+          "amount": "3000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "38000",
+        "vat_total": "0",
+        "grand_total": "38000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0065": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Bubur Polos + Telur",
+          "quantity": "1",
+          "unit_price": "13000",
+          "amount": "13000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "13000",
+        "vat_total": "0",
+        "grand_total": "13000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0042": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "KFC",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Chicken HCC, 1Pcs",
+          "quantity": "1",
+          "unit_price": "15000",
+          "amount": "15000",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "15000",
+        "vat_total": "1500",
+        "grand_total": "16500"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0022": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Tous Les Jours",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "[MD] SOFT STEAMED CHEESEC",
+          "quantity": "2",
+          "unit_price": "10000",
+          "amount": "20000",
+          "vat_rate": null
+        },
+        {
+          "description": "[MD] SOFT STEAMED CHOCOCA",
+          "quantity": "2",
+          "unit_price": "10000",
+          "amount": "20000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "40000",
+        "vat_total": "0",
+        "grand_total": "40000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0087": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "VIETNAMESE PHO NOODLE",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "PHO TAI CHIN",
+          "quantity": "1",
+          "unit_price": "36500",
+          "amount": "36500",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "36500",
+        "vat_total": "3650",
+        "grand_total": "40150"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0066": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "PILLOW DURIA",
+          "quantity": "1",
+          "unit_price": "36364",
+          "amount": "36364",
+          "vat_rate": null
+        },
+        {
+          "description": "PLASTIK 25",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "36364",
+        "vat_total": "3636",
+        "grand_total": "40000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0088": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Auntie Anne's",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "STIX ECLAIRS",
+          "quantity": "1",
+          "unit_price": "19000",
+          "amount": "19000",
+          "vat_rate": null
+        },
+        {
+          "description": "ALMOND CREAM CHEESE",
+          "quantity": "1",
+          "unit_price": "28000",
+          "amount": "28000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "47000",
+        "vat_total": "0",
+        "grand_total": "47000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0044": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "XXI cafe",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Combo 1",
+          "quantity": "1",
+          "unit_price": "30000",
+          "amount": "30000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "30.000",
+        "vat_total": "0",
+        "grand_total": "30.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 30000 != subtotal 30.000 (diff=29970.000)"
+      ]
+    },
+    "error": null
+  },
+  "0043": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "KB BAKE",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Cheese Tart Box of 6",
+          "quantity": "6",
+          "unit_price": "27500",
+          "amount": "165000",
+          "vat_rate": null
+        },
+        {
+          "description": "PP Carrier",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "165000.00",
+        "vat_total": "15000.00",
+        "grand_total": "165000.00"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 180000.00 != grand_total 165000.00 (diff=15000.00)"
+      ]
+    },
+    "error": null
+  },
+  "0067": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "2005-CHEESE JOHN",
+          "quantity": "1",
+          "unit_price": "9500",
+          "amount": "9500",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "9500.00",
+        "vat_total": "0.00",
+        "grand_total": "9500.00"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0023": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "TWIST DONUT",
+          "quantity": "6",
+          "unit_price": "9000",
+          "amount": "54000",
+          "vat_rate": null
+        },
+        {
+          "description": "REDBEAN BREAD",
+          "quantity": "1",
+          "unit_price": "9000",
+          "amount": "9000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "63000",
+        "vat_total": "0",
+        "grand_total": "63000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0045": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "XXI Cafe",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Lemon Tea (L.)",
+          "quantity": "1",
+          "unit_price": "25000",
+          "amount": "25000",
+          "vat_rate": null
+        },
+        {
+          "description": "Mike & Ike Original",
+          "quantity": "1",
+          "unit_price": "28000",
+          "amount": "28000",
+          "vat_rate": null
+        },
+        {
+          "description": "Mike & Berry",
+          "quantity": "1",
+          "unit_price": "28000",
+          "amount": "28000",
+          "vat_rate": null
+        },
+        {
+          "description": "Roti Keju Manis.",
+          "quantity": "1",
+          "unit_price": "7000",
+          "amount": "7000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "88.000",
+        "vat_total": "0",
+        "grand_total": "88.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 88000 != subtotal 88.000 (diff=87912.000)"
+      ]
+    },
+    "error": null
+  },
+  "0089": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "XXL Crispy Chicken",
+          "quantity": "1",
+          "unit_price": "40000",
+          "amount": "40000",
+          "vat_rate": null
+        },
+        {
+          "description": "- Pedas sedikit",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "40000",
+        "vat_total": "0",
+        "grand_total": "40000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0024": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "5001-Corn Flakes Cookies",
+          "quantity": "1",
+          "unit_price": "56000",
+          "amount": "56000",
+          "vat_rate": null
+        },
+        {
+          "description": "5003-Chokoreto Cookies",
+          "quantity": "1",
+          "unit_price": "62000",
+          "amount": "62000",
+          "vat_rate": null
+        },
+        {
+          "description": "6002-Plastic Bag Medium",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "118000",
+        "vat_total": "0",
+        "grand_total": "118000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0068": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "ICED TT",
+          "quantity": "1",
+          "unit_price": "20000",
+          "amount": "20000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "20000",
+        "vat_total": "0",
+        "grand_total": "20000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0090": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "CIRENG PANDAWA",
+          "quantity": "1",
+          "unit_price": "26818",
+          "amount": "26818",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "26818",
+        "vat_total": "2681",
+        "grand_total": "29500"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 29499 != grand_total 29500 (diff=1)"
+      ]
+    },
+    "error": null
+  },
+  "0046": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Koi",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "S-Bubble Milk Tea 100%",
+          "quantity": "1",
+          "unit_price": "20000",
+          "amount": "20000",
+          "vat_rate": null
+        },
+        {
+          "description": "S-Caramel Milk Tea 100%",
+          "quantity": "1",
+          "unit_price": "20000",
+          "amount": "20000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "40000",
+        "vat_total": "0",
+        "grand_total": "40000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0025": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Tous Les Jours",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "TWIST STRAWBERRY DONUT",
+          "quantity": "1",
+          "unit_price": "10000",
+          "amount": "10000",
+          "vat_rate": null
+        },
+        {
+          "description": "TLJ CROQUETTE",
+          "quantity": "1",
+          "unit_price": "17000",
+          "amount": "17000",
+          "vat_rate": null
+        },
+        {
+          "description": "POTATO PEPPER BAGEL",
+          "quantity": "1",
+          "unit_price": "16000",
+          "amount": "16000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "43000",
+        "vat_total": "0",
+        "grand_total": "43000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0091": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": "2019-04-06",
+        "due_date": null,
+        "seller_name": "BAKSO MALAM",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "BAKSO BNGKS",
+          "quantity": "1",
+          "unit_price": "15000",
+          "amount": "15000",
+          "vat_rate": null
+        },
+        {
+          "description": "GORENGAN",
+          "quantity": "6",
+          "unit_price": "1000",
+          "amount": "6000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "21000",
+        "vat_total": "0",
+        "grand_total": "21000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0047": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "COPIA 1 /GB 2100252000358",
+          "quantity": "1",
+          "unit_price": "45000",
+          "amount": "45000",
+          "vat_rate": null
+        },
+        {
+          "description": "PLASTIC BAG RED CENTRAL SI 9100544260074",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        },
+        {
+          "description": "COPIA 1 /GB 2100252000358",
+          "quantity": "1",
+          "unit_price": "18000",
+          "amount": "18000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "63000.00",
+        "vat_total": "0.00",
+        "grand_total": "63000.00"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0026": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Bakmi Bangka",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Nasi Cap Cay Porsi Besar",
+          "quantity": "1",
+          "unit_price": "65000",
+          "amount": "65000",
+          "vat_rate": null
+        },
+        {
+          "description": "Teh Tawar",
+          "quantity": "2",
+          "unit_price": "4000",
+          "amount": "8000",
+          "vat_rate": null
+        },
+        {
+          "description": "Fu Yung Hai",
+          "quantity": "1",
+          "unit_price": "65000",
+          "amount": "65000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "138000",
+        "vat_total": "0",
+        "grand_total": "138000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0048": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "KOI Cafe",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "S-Hazelnut KOI Cafe, 25% Less Ice",
+          "quantity": "1",
+          "unit_price": "25000",
+          "amount": "25000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "22728",
+        "vat_total": "2272",
+        "grand_total": "25000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 25000 != subtotal 22728 (diff=2272)"
+      ]
+    },
+    "error": null
+  },
+  "0069": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": "2017-05-23",
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "[MD] SOFT MORNING ROLL",
+          "quantity": "1",
+          "unit_price": "18000",
+          "amount": "18000",
+          "vat_rate": null
+        },
+        {
+          "description": "REAL HONEY PANCAKE BREAD",
+          "quantity": "2",
+          "unit_price": "10000",
+          "amount": "20000",
+          "vat_rate": null
+        },
+        {
+          "description": "CUSTARD BRIOCHE",
+          "quantity": "4",
+          "unit_price": "9000",
+          "amount": "36000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "74000",
+        "vat_total": "0",
+        "grand_total": "74000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0070": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "UDANG RE =*LARGE*==",
+          "quantity": "2",
+          "unit_price": "216000",
+          "amount": "432000",
+          "vat_rate": null
+        },
+        {
+          "description": "AYM GR JUN NJAN =*MEDIUM*=",
+          "quantity": "1",
+          "unit_price": "108000",
+          "amount": "108000",
+          "vat_rate": null
+        },
+        {
+          "description": "SAPO TH SEAFOOD =*LARGE*==",
+          "quantity": "1",
+          "unit_price": "172000",
+          "amount": "172000",
+          "vat_rate": null
+        },
+        {
+          "description": "POCAI 3 =*MEDIUM*=",
+          "quantity": "2",
+          "unit_price": "111000",
+          "amount": "222000",
+          "vat_rate": null
+        },
+        {
+          "description": "GURAME FILLET M ASAM MANIS",
+          "quantity": "1",
+          "unit_price": "163000",
+          "amount": "163000",
+          "vat_rate": null
+        },
+        {
+          "description": "BIHUN GORENG JJ =*LARGE*==",
+          "quantity": "1",
+          "unit_price": "116000",
+          "amount": "116000",
+          "vat_rate": null
+        },
+        {
+          "description": "ICED TEA",
+          "quantity": "5",
+          "unit_price": "12000",
+          "amount": "60000",
+          "vat_rate": null
+        },
+        {
+          "description": "NASI PUTIH",
+          "quantity": "7",
+          "unit_price": "10000",
+          "amount": "70000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "1343000",
+        "vat_total": "142358",
+        "grand_total": "1565938"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 1485358 != grand_total 1565938 (diff=80580)"
+      ]
+    },
+    "error": null
+  },
+  "0027": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "FOODPRINT",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "PKT AYAM",
+          "quantity": "1",
+          "unit_price": "33000",
+          "amount": "33000",
+          "vat_rate": "0.1"
+        },
+        {
+          "description": "GULAI OTAK",
+          "quantity": "1",
+          "unit_price": "23000",
+          "amount": "23000",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "56000",
+        "vat_total": "5600",
+        "grand_total": "61600"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0071": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Cuka Apel Tetes 1",
+          "quantity": "1",
+          "unit_price": "198000",
+          "amount": "198000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "198000",
+        "vat_total": "0",
+        "grand_total": "198000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0092": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "CGV",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "TICKET CP",
+          "quantity": "4",
+          "unit_price": "60000",
+          "amount": "240000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "240.000",
+        "vat_total": "0",
+        "grand_total": "240.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 240000 != subtotal 240.000 (diff=239760.000)"
+      ]
+    },
+    "error": null
+  },
+  "0049": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Ptgs Eggtart",
+          "quantity": "1",
+          "unit_price": "12000",
+          "amount": "12000",
+          "vat_rate": null
+        },
+        {
+          "description": "Choco Melt",
+          "quantity": "1",
+          "unit_price": "11000",
+          "amount": "11000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "23000",
+        "vat_total": "0",
+        "grand_total": "23000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0093": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "THAI ICED TEA (L)",
+          "quantity": "1",
+          "unit_price": "16363",
+          "amount": "16363",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "16363",
+        "vat_total": "1636",
+        "grand_total": "17999"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0028": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "SAMGYOPSAL",
+          "quantity": "2",
+          "unit_price": "97000",
+          "amount": "194000",
+          "vat_rate": null
+        },
+        {
+          "description": "SUL LUNG TANG",
+          "quantity": "1",
+          "unit_price": "75000",
+          "amount": "75000",
+          "vat_rate": null
+        },
+        {
+          "description": "MAKOLI",
+          "quantity": "1",
+          "unit_price": "100000",
+          "amount": "100000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "369000",
+        "vat_total": "38745",
+        "grand_total": "426195"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 407745 != grand_total 426195 (diff=18450)"
+      ]
+    },
+    "error": null
+  },
+  "0072": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "D'crepes",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Choco Devil",
+          "quantity": "1",
+          "unit_price": "15909",
+          "amount": "15909",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "15909",
+        "vat_total": "1591",
+        "grand_total": "17500"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0050": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "SplPrice Cadburry",
+          "quantity": "1",
+          "unit_price": "17727",
+          "amount": "17727",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "17727",
+        "vat_total": "1773",
+        "grand_total": "19500"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0094": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "PHO 24",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "TAHU GORENG",
+          "quantity": "1",
+          "unit_price": "28000",
+          "amount": "28000",
+          "vat_rate": null
+        },
+        {
+          "description": "CAKWE",
+          "quantity": "1",
+          "unit_price": "17000",
+          "amount": "17000",
+          "vat_rate": null
+        },
+        {
+          "description": "PHO TAI CHIN (R)",
+          "quantity": "1",
+          "unit_price": "63000",
+          "amount": "63000",
+          "vat_rate": null
+        },
+        {
+          "description": "TEA",
+          "quantity": "1",
+          "unit_price": "11000",
+          "amount": "11000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "119000",
+        "vat_total": "12733",
+        "grand_total": "140063"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 131733 != grand_total 140063 (diff=8330)"
+      ]
+    },
+    "error": null
+  },
+  "0029": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "COLD OCHA",
+          "quantity": "1",
+          "unit_price": "10909",
+          "amount": "10909",
+          "vat_rate": null
+        },
+        {
+          "description": "BCA PROMO",
+          "quantity": "1",
+          "unit_price": "54455",
+          "amount": "54455",
+          "vat_rate": null
+        },
+        {
+          "description": "ABURA UDON SPICY",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        },
+        {
+          "description": "KAKE UDON",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        },
+        {
+          "description": "SKEWERED SHUMAI",
+          "quantity": "1",
+          "unit_price": "12727",
+          "amount": "12727",
+          "vat_rate": null
+        },
+        {
+          "description": "SKEWERED TOFU ROLL",
+          "quantity": "1",
+          "unit_price": "12727",
+          "amount": "12727",
+          "vat_rate": null
+        },
+        {
+          "description": "EBI TEMPURA",
+          "quantity": "1",
+          "unit_price": "13636",
+          "amount": "13636",
+          "vat_rate": null
+        },
+        {
+          "description": "KITSUNE UDON (KIDS)",
+          "quantity": "1",
+          "unit_price": "28182",
+          "amount": "28182",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "132636",
+        "vat_total": "13264",
+        "grand_total": "145900"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0073": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "1001-Choco Bun",
+          "quantity": "1",
+          "unit_price": "22000",
+          "amount": "22000",
+          "vat_rate": null
+        },
+        {
+          "description": "6001-Plastic Bag Small",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "22.000",
+        "vat_total": "0",
+        "grand_total": "22.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 22000 != subtotal 22.000 (diff=21978.000)"
+      ]
+    },
+    "error": null
+  },
+  "0051": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Solaria",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "(TA) NASI GORENG TERI MEDAN",
+          "quantity": "4",
+          "unit_price": "41365",
+          "amount": "165460",
+          "vat_rate": null
+        },
+        {
+          "description": "(TA) BIHUN GORENG SEAFOOD",
+          "quantity": "1",
+          "unit_price": "40456",
+          "amount": "40456",
+          "vat_rate": null
+        },
+        {
+          "description": "(TA) KWETIAW SEAFOOD SIRAM",
+          "quantity": "1",
+          "unit_price": "42274",
+          "amount": "42274",
+          "vat_rate": null
+        },
+        {
+          "description": "(TA) NASI GORENG",
+          "quantity": "2",
+          "unit_price": "27728",
+          "amount": "55456",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "303646",
+        "vat_total": "30365",
+        "grand_total": "334000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 334011 != grand_total 334000 (diff=11)"
+      ]
+    },
+    "error": null
+  },
+  "0030": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Kupon 3",
+          "quantity": "1",
+          "unit_price": "28636",
+          "amount": "28636",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "28636",
+        "vat_total": "2864",
+        "grand_total": "31500"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0095": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "A FUNG",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "BASO TAHU",
+          "quantity": "1",
+          "unit_price": "43181",
+          "amount": "43181",
+          "vat_rate": "0.1"
+        },
+        {
+          "description": "ES JERUK",
+          "quantity": "1",
+          "unit_price": "13000",
+          "amount": "13000",
+          "vat_rate": "0.1"
+        }
+      ],
+      "totals": {
+        "subtotal": "56181",
+        "vat_total": "5618",
+        "grand_total": "62000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 61799 != grand_total 62000 (diff=201)"
+      ]
+    },
+    "error": null
+  },
+  "0096": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "BBQ Chicken",
+          "quantity": "1",
+          "unit_price": "41000",
+          "amount": "41000",
+          "vat_rate": null
+        },
+        {
+          "description": "- Tidak Pedas",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "41000",
+        "vat_total": "0",
+        "grand_total": "41000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0052": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Dum Dum Thai Drinks",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "THAI ICED TEA",
+          "quantity": "1",
+          "unit_price": "20000",
+          "amount": "20000",
+          "vat_rate": null
+        },
+        {
+          "description": "THAI ICED TEA",
+          "quantity": "1",
+          "unit_price": "20000",
+          "amount": "20000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "40.000",
+        "vat_total": "0",
+        "grand_total": "40.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 40000 != subtotal 40.000 (diff=39960.000)"
+      ]
+    },
+    "error": null
+  },
+  "0075": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "PIZZA HUT",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "CHOCO PUFF",
+          "quantity": "1",
+          "unit_price": "29091",
+          "amount": "29091",
+          "vat_rate": null
+        },
+        {
+          "description": "CREAMY BEEF CLS FTC",
+          "quantity": "1",
+          "unit_price": "42727",
+          "amount": "42727",
+          "vat_rate": null
+        },
+        {
+          "description": "NEW ORIENTAL CHK RICE",
+          "quantity": "1",
+          "unit_price": "34545",
+          "amount": "34545",
+          "vat_rate": null
+        },
+        {
+          "description": "LIPTON PITCHER",
+          "quantity": "1",
+          "unit_price": "54545",
+          "amount": "54545",
+          "vat_rate": null
+        },
+        {
+          "description": "SC/P SUPER SUPREME",
+          "quantity": "1",
+          "unit_price": "47273",
+          "amount": "47273",
+          "vat_rate": null
+        },
+        {
+          "description": "CB/P BLACK PEPP BEEF",
+          "quantity": "1",
+          "unit_price": "48182",
+          "amount": "48182",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "256363",
+        "vat_total": "25637",
+        "grand_total": "282000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0074": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "BLACKCURRANT",
+          "quantity": "1",
+          "unit_price": "32000",
+          "amount": "32000",
+          "vat_rate": null
+        },
+        {
+          "description": "SPRITE",
+          "quantity": "1",
+          "unit_price": "32000",
+          "amount": "32000",
+          "vat_rate": null
+        },
+        {
+          "description": "GRILLED CALAMARI",
+          "quantity": "1",
+          "unit_price": "85000",
+          "amount": "85000",
+          "vat_rate": null
+        },
+        {
+          "description": "DINE FOR 2",
+          "quantity": "1",
+          "unit_price": "129000",
+          "amount": "129000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "278000",
+        "vat_total": "30024",
+        "grand_total": "330264"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 308024 != grand_total 330264 (diff=22240)"
+      ]
+    },
+    "error": null
+  },
+  "0053": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Kopi Legit",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Pecel Komplit + Nasi",
+          "quantity": "1",
+          "unit_price": "42000",
+          "amount": "42000",
+          "vat_rate": null
+        },
+        {
+          "description": "SOTO KUDUS",
+          "quantity": "1",
+          "unit_price": "47000",
+          "amount": "47000",
+          "vat_rate": null
+        },
+        {
+          "description": "Mineral Water",
+          "quantity": "2",
+          "unit_price": "9000",
+          "amount": "18000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "107.000",
+        "vat_total": "11.235",
+        "grand_total": "123.585"
+      },
+      "confidence": 0.5,
+      "needs_review_reasons": [
+        "line_items sum 107000 != subtotal 107.000 (diff=106893.000)",
+        "subtotal+vat 118.235 != grand_total 123.585 (diff=5.350)"
+      ]
+    },
+    "error": null
+  },
+  "0097": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": "2019-02-02",
+        "due_date": null,
+        "seller_name": "BUBUR AYAM PARKIRAN",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "BUBUR GO",
+          "quantity": "2",
+          "unit_price": "20000",
+          "amount": "40000",
+          "vat_rate": null
+        },
+        {
+          "description": "PUYUH GO",
+          "quantity": "1",
+          "unit_price": "6000",
+          "amount": "6000",
+          "vat_rate": null
+        },
+        {
+          "description": "SATE ATI GO",
+          "quantity": "3",
+          "unit_price": "3000",
+          "amount": "9000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "55.000",
+        "vat_total": "0",
+        "grand_total": "55.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 55000 != subtotal 55.000 (diff=54945.000)"
+      ]
+    },
+    "error": null
+  },
+  "0076": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "BASO TAHU",
+          "quantity": "1",
+          "unit_price": "46000",
+          "amount": "46000",
+          "vat_rate": null
+        },
+        {
+          "description": "NASI PUTIH",
+          "quantity": "1",
+          "unit_price": "6000",
+          "amount": "6000",
+          "vat_rate": null
+        },
+        {
+          "description": "BASO TAHU",
+          "quantity": "1",
+          "unit_price": "46000",
+          "amount": "46000",
+          "vat_rate": null
+        },
+        {
+          "description": "NASI PUTIH",
+          "quantity": "2",
+          "unit_price": "6000",
+          "amount": "12000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "110000",
+        "vat_total": "0",
+        "grand_total": "110000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0031": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "SALMON PESTO",
+          "quantity": "1",
+          "unit_price": "85500",
+          "amount": "85500",
+          "vat_rate": null
+        },
+        {
+          "description": "SALMON PESTO",
+          "quantity": "1",
+          "unit_price": "85500",
+          "amount": "85500",
+          "vat_rate": null
+        },
+        {
+          "description": "Disc -100%(ITM06)",
+          "quantity": "1",
+          "unit_price": "-85500",
+          "amount": "-85500",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "85500",
+        "vat_total": "18126",
+        "grand_total": "113886"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 103626 != grand_total 113886 (diff=10260)"
+      ]
+    },
+    "error": null
+  },
+  "0054": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Dynamic",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "KACANG MERAH",
+          "quantity": "1",
+          "unit_price": "10000",
+          "amount": "10000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "10000",
+        "vat_total": "0",
+        "grand_total": "10000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0032": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Dookki",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "THAI ICED GREEN TEA",
+          "quantity": "1",
+          "unit_price": "24000",
+          "amount": "24000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "24.000",
+        "vat_total": "0",
+        "grand_total": "24.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 24000 != subtotal 24.000 (diff=23976.000)"
+      ]
+    },
+    "error": null
+  },
+  "0033": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "GRILLED BABY POTATO (R",
+          "quantity": "1",
+          "unit_price": "50500",
+          "amount": "50500",
+          "vat_rate": null
+        },
+        {
+          "description": "HOT TUNA",
+          "quantity": "1",
+          "unit_price": "67000",
+          "amount": "67000",
+          "vat_rate": null
+        },
+        {
+          "description": "HOT TUNA",
+          "quantity": "1",
+          "unit_price": "67000",
+          "amount": "67000",
+          "vat_rate": null
+        },
+        {
+          "description": "Disc -100%(ITM06)",
+          "quantity": "1",
+          "unit_price": "-67000",
+          "amount": "-67000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "117500",
+        "vat_total": "19557",
+        "grand_total": "148127"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 137057 != grand_total 148127 (diff=11070)"
+      ]
+    },
+    "error": null
+  },
+  "0055": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Tous Les Jours",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "APPLE CINNAMON PASTRY",
+          "quantity": "1",
+          "unit_price": "22000",
+          "amount": "22000",
+          "vat_rate": null
+        },
+        {
+          "description": "ROYAL CHEESE TART",
+          "quantity": "2",
+          "unit_price": "16000",
+          "amount": "32000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "54000",
+        "vat_total": "0",
+        "grand_total": "54000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0098": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "BLACK PEPPER MEATBALL PAS",
+          "quantity": "1",
+          "unit_price": "79000",
+          "amount": "79000",
+          "vat_rate": null
+        },
+        {
+          "description": "TRUFFLE CREAM",
+          "quantity": "1",
+          "unit_price": "77000",
+          "amount": "77000",
+          "vat_rate": null
+        },
+        {
+          "description": "EARL GREY MILK TEA",
+          "quantity": "1",
+          "unit_price": "59000",
+          "amount": "59000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "215000",
+        "vat_total": "22790",
+        "grand_total": "250690"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 237790 != grand_total 250690 (diff=12900)"
+      ]
+    },
+    "error": null
+  },
+  "0077": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "TRIPPLE CHEESE",
+          "quantity": "1",
+          "unit_price": "17000",
+          "amount": "17000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "17000",
+        "vat_total": "0",
+        "grand_total": "17000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0034": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": "Ayam Geprek Bensu",
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "Ash Chick Sambal Matah",
+          "quantity": "5",
+          "unit_price": "15000",
+          "amount": "75000",
+          "vat_rate": null
+        },
+        {
+          "description": "Jamur Goreng",
+          "quantity": "2",
+          "unit_price": "5000",
+          "amount": "10000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "85.000",
+        "vat_total": "8.500",
+        "grand_total": "93.500"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 85000 != subtotal 85.000 (diff=84915.000)"
+      ]
+    },
+    "error": null
+  },
+  "0099": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "IDR"
+      },
+      "line_items": [
+        {
+          "description": "FL-Xmas 30 Off",
+          "quantity": "1",
+          "unit_price": "68180",
+          "amount": "68180",
+          "vat_rate": null
+        },
+        {
+          "description": "PAKET SLICES",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        },
+        {
+          "description": "\u00bb FL Cake - French Vanilla SLC",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        },
+        {
+          "description": "PAKET SLICES",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        },
+        {
+          "description": "\u00bb FL Cake - Green Tea SLC",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        },
+        {
+          "description": "PAKET SLICES",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        },
+        {
+          "description": "FL Cake - Belgium Choco SLC",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "68180",
+        "vat_total": "6818",
+        "grand_total": "75000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "subtotal+vat 74998 != grand_total 75000 (diff=2)"
+      ]
+    },
+    "error": null
+  },
+  "0035": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "TWIST DONUT",
+          "quantity": "2",
+          "unit_price": "9000",
+          "amount": "18000",
+          "vat_rate": null
+        },
+        {
+          "description": "BANANA DONUT",
+          "quantity": "1",
+          "unit_price": "11000",
+          "amount": "11000",
+          "vat_rate": null
+        },
+        {
+          "description": "CREAMCHEESE BREAD",
+          "quantity": "1",
+          "unit_price": "13000",
+          "amount": "13000",
+          "vat_rate": null
+        },
+        {
+          "description": "FRANKFRUT SAUSAGE ROLL",
+          "quantity": "1",
+          "unit_price": "12000",
+          "amount": "12000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "54000",
+        "vat_total": "0",
+        "grand_total": "54000"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0056": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": "TRY"
+      },
+      "line_items": [
+        {
+          "description": "AIR MINERAL",
+          "quantity": "1",
+          "unit_price": "8181",
+          "amount": "8181",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "8181",
+        "vat_total": "818",
+        "grand_total": "8999"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  },
+  "0079": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "1001-Choco Bun",
+          "quantity": "1",
+          "unit_price": "22000",
+          "amount": "22000",
+          "vat_rate": null
+        },
+        {
+          "description": "6001-Plastic Bag Small",
+          "quantity": "1",
+          "unit_price": "0",
+          "amount": "0",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "22.000",
+        "vat_total": "0",
+        "grand_total": "22.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 22000 != subtotal 22.000 (diff=21978.000)"
+      ]
+    },
+    "error": null
+  },
+  "0057": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "ICED TT",
+          "quantity": "1",
+          "unit_price": "20000",
+          "amount": "20000",
+          "vat_rate": null
+        },
+        {
+          "description": "ICED GT",
+          "quantity": "1",
+          "unit_price": "22000",
+          "amount": "22000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "20000",
+        "vat_total": "2000",
+        "grand_total": "42000"
+      },
+      "confidence": 0.5,
+      "needs_review_reasons": [
+        "line_items sum 42000 != subtotal 20000 (diff=22000)",
+        "subtotal+vat 22000 != grand_total 42000 (diff=20000)"
+      ]
+    },
+    "error": null
+  },
+  "0078": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "Lemon Tea (L)",
+          "quantity": "1",
+          "unit_price": "25000",
+          "amount": "25000",
+          "vat_rate": null
+        },
+        {
+          "description": "Extra Jelly Lychee",
+          "quantity": "1",
+          "unit_price": "5000",
+          "amount": "5000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "30.000",
+        "vat_total": "0",
+        "grand_total": "30.000"
+      },
+      "confidence": 0.75,
+      "needs_review_reasons": [
+        "line_items sum 30000 != subtotal 30.000 (diff=29970.000)"
+      ]
+    },
+    "error": null
+  },
+  "0058": {
+    "invoice": {
+      "header": {
+        "invoice_number": null,
+        "issue_date": null,
+        "due_date": null,
+        "seller_name": null,
+        "seller_inn": null,
+        "buyer_name": null,
+        "buyer_inn": null,
+        "currency": null
+      },
+      "line_items": [
+        {
+          "description": "PHO BO TAI",
+          "quantity": "1",
+          "unit_price": "55000",
+          "amount": "55000",
+          "vat_rate": null
+        }
+      ],
+      "totals": {
+        "subtotal": "55000",
+        "vat_total": "5500",
+        "grand_total": "60500"
+      },
+      "confidence": 1.0,
+      "needs_review_reasons": []
+    },
+    "error": null
+  }
+}

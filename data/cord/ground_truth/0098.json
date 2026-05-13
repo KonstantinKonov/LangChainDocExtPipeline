@@ -1,0 +1,46 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "BLACK PAPPER MEATBALL PAS",
+      "quantity": "1",
+      "unit_price": "79000",
+      "amount": "79000",
+      "vat_rate": null
+    },
+    {
+      "description": "TRUFFLE CREAM",
+      "quantity": "1",
+      "unit_price": "77000",
+      "amount": "77000",
+      "vat_rate": null
+    },
+    {
+      "description": "EARL GREY MILK TEA",
+      "quantity": "1",
+      "unit_price": "59000",
+      "amount": "59000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "215000",
+    "vat_total": "22790",
+    "grand_total": "250690"
+  },
+  "_source": "cord-v2",
+  "_image_id": 98,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

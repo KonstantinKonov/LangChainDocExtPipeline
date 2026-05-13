@@ -1,0 +1,39 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "XXI Java Tea (M)",
+      "quantity": "1",
+      "unit_price": "18.000",
+      "amount": "18.000",
+      "vat_rate": null
+    },
+    {
+      "description": "Combo 2",
+      "quantity": "1",
+      "unit_price": "30.000",
+      "amount": "30.000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "48.000",
+    "vat_total": "0",
+    "grand_total": "48.000"
+  },
+  "_source": "cord-v2",
+  "_image_id": 62,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

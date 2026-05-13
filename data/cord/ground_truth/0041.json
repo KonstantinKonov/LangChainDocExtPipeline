@@ -1,0 +1,95 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "Chicken Maryland",
+      "quantity": "1",
+      "unit_price": "47619.00",
+      "amount": "47619.00",
+      "vat_rate": null
+    },
+    {
+      "description": "Cappucino (Hot/Iced)",
+      "quantity": "1",
+      "unit_price": "30303.00",
+      "amount": "30303.00",
+      "vat_rate": null
+    },
+    {
+      "description": "Naga Lychee Juice",
+      "quantity": "1",
+      "unit_price": "34632.00",
+      "amount": "34632.00",
+      "vat_rate": null
+    },
+    {
+      "description": "Cafe Latte",
+      "quantity": "1",
+      "unit_price": "30303.00",
+      "amount": "30303.00",
+      "vat_rate": null
+    },
+    {
+      "description": "Hot Chocolate Marshmallo",
+      "quantity": "1",
+      "unit_price": "30303.00",
+      "amount": "30303.00",
+      "vat_rate": null
+    },
+    {
+      "description": "Chicken Cesar Salad",
+      "quantity": "1",
+      "unit_price": "43290.00",
+      "amount": "43290.00",
+      "vat_rate": null
+    },
+    {
+      "description": "Mineral Water",
+      "quantity": "1",
+      "unit_price": "12987.00",
+      "amount": "12987.00",
+      "vat_rate": null
+    },
+    {
+      "description": "Mineral Water",
+      "quantity": "1",
+      "unit_price": "12987.00",
+      "amount": "12987.00",
+      "vat_rate": null
+    },
+    {
+      "description": "Lychee/Peach/Lemon/Mango",
+      "quantity": "1",
+      "unit_price": "25974.00",
+      "amount": "25974.00",
+      "vat_rate": null
+    },
+    {
+      "description": "Chicken Maryland",
+      "quantity": "1",
+      "unit_price": "47619.00",
+      "amount": "47619.00",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "316017.00",
+    "vat_total": "48982.68",
+    "grand_total": "365000.00"
+  },
+  "_source": "cord-v2",
+  "_image_id": 41,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

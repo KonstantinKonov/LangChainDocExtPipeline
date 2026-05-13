@@ -1,0 +1,88 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc-extraction"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    # Web
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "python-multipart>=0.0.9",
+
+    # LangChain
+    "langchain>=0.3",
+    "langchain-core>=0.3",
+    "langchain-community>=0.3",
+    "langchain-openai>=0.2",
+    "langsmith>=0.1",
+
+    # PDF → images (для мультимодального LLM)
+    "pymupdf>=1.24",
+
+    # Data / validation
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+
+    # Database
+    "sqlalchemy>=2.0",
+    "alembic>=1.13",
+    "asyncpg>=0.29",
+    "pgvector>=0.3",
+
+    # Queue
+    "arq>=0.26",
+    "redis>=5.0",
+
+    # Storage
+    "minio>=7.2",
+
+    # Evals
+    "python-levenshtein>=0.25",
+    "scipy>=1.13",
+
+    # Synthetic data
+    "reportlab>=4.2",
+    "faker>=25.0",
+
+    # Datasets (CORD golden set)
+    "datasets>=2.20",
+    "img2pdf>=0.5",
+]
+
+[project.optional-dependencies]
+# Устанавливать только на этапе 2 (сложные layout'ы, сканы)
+# ВНИМАНИЕ: тянет torch (~2 GB)
+ocr = [
+    "unstructured[pdf]>=0.15",
+    "unstructured[ocr]>=0.15",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "httpx>=0.27",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = false
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

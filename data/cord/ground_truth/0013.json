@@ -1,0 +1,39 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "BASO KUAH",
+      "quantity": "1",
+      "unit_price": "43.636",
+      "amount": "43.636",
+      "vat_rate": null
+    },
+    {
+      "description": "A.MINERAL GELAS",
+      "quantity": "1",
+      "unit_price": "3000",
+      "amount": "3000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "46.636",
+    "vat_total": "4.664",
+    "grand_total": "51.300"
+  },
+  "_source": "cord-v2",
+  "_image_id": 13,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

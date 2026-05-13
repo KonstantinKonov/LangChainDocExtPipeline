@@ -1,0 +1,46 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "[MD] SOFT MORNING ROLL",
+      "quantity": "1",
+      "unit_price": "18000",
+      "amount": "18000",
+      "vat_rate": null
+    },
+    {
+      "description": "REAL HONEY PANCAKE BREAD",
+      "quantity": "2",
+      "unit_price": "20000",
+      "amount": "40000",
+      "vat_rate": null
+    },
+    {
+      "description": "CUSTARD BRIOCHE",
+      "quantity": "4",
+      "unit_price": "36000",
+      "amount": "144000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "74000",
+    "vat_total": "0",
+    "grand_total": "74000"
+  },
+  "_source": "cord-v2",
+  "_image_id": 69,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

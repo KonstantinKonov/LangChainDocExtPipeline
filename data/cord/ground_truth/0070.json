@@ -1,0 +1,95 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "UDANG RE",
+      "quantity": "2",
+      "unit_price": "432000",
+      "amount": "864000",
+      "vat_rate": null
+    },
+    {
+      "description": "=*LARGE*==",
+      "quantity": "2",
+      "unit_price": "0",
+      "amount": "0",
+      "vat_rate": null
+    },
+    {
+      "description": "AYM GR JUN NJAN",
+      "quantity": "1",
+      "unit_price": "108000",
+      "amount": "108000",
+      "vat_rate": null
+    },
+    {
+      "description": "SAPO TH SEAFOOD",
+      "quantity": "1",
+      "unit_price": "172000",
+      "amount": "172000",
+      "vat_rate": null
+    },
+    {
+      "description": "POCAI 3",
+      "quantity": "2",
+      "unit_price": "222.000",
+      "amount": "444.000",
+      "vat_rate": null
+    },
+    {
+      "description": "=*MEDIUM*=",
+      "quantity": "2",
+      "unit_price": "0",
+      "amount": "0",
+      "vat_rate": null
+    },
+    {
+      "description": "GURAME FILLET M",
+      "quantity": "1",
+      "unit_price": "163000",
+      "amount": "163000",
+      "vat_rate": null
+    },
+    {
+      "description": "BIHUN GORENG JJ",
+      "quantity": "1",
+      "unit_price": "116000",
+      "amount": "116000",
+      "vat_rate": null
+    },
+    {
+      "description": "ICED TEA",
+      "quantity": "5",
+      "unit_price": "60000",
+      "amount": "300000",
+      "vat_rate": null
+    },
+    {
+      "description": "NASI PUTIH",
+      "quantity": "7",
+      "unit_price": "70000",
+      "amount": "490000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "1343000",
+    "vat_total": "142358",
+    "grand_total": "1565938"
+  },
+  "_source": "cord-v2",
+  "_image_id": 70,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

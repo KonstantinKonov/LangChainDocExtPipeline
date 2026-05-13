@@ -1,0 +1,46 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "LUNCH BOX 3P SET W/RED BAG & SP00 N.",
+      "quantity": "8",
+      "unit_price": "1944000",
+      "amount": "1555200",
+      "vat_rate": null
+    },
+    {
+      "description": "RICE CASE 7L W/CUP",
+      "quantity": "5",
+      "unit_price": "975000",
+      "amount": "780000",
+      "vat_rate": null
+    },
+    {
+      "description": "LUNCH BOX 3P SET W/BLACK BAG & SP OON",
+      "quantity": "4",
+      "unit_price": "972000",
+      "amount": "777600",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": null,
+    "vat_total": "0",
+    "grand_total": null
+  },
+  "_source": "cord-v2",
+  "_image_id": 39,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}

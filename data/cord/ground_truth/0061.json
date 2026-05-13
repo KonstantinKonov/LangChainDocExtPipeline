@@ -1,0 +1,67 @@
+{
+  "header": {
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "seller_name": null,
+    "seller_inn": null,
+    "buyer_name": null,
+    "buyer_inn": null,
+    "currency": null
+  },
+  "line_items": [
+    {
+      "description": "TALAM UNGU",
+      "quantity": "1",
+      "unit_price": "6500",
+      "amount": "6500",
+      "vat_rate": null
+    },
+    {
+      "description": "AREM - AREM",
+      "quantity": "1",
+      "unit_price": "8000",
+      "amount": "8000",
+      "vat_rate": null
+    },
+    {
+      "description": "LEMPER",
+      "quantity": "1",
+      "unit_price": "18000",
+      "amount": "18000",
+      "vat_rate": null
+    },
+    {
+      "description": "MIKA SEDANG",
+      "quantity": "1",
+      "unit_price": "0",
+      "amount": "0",
+      "vat_rate": null
+    },
+    {
+      "description": "PLASTIK KECIL",
+      "quantity": "1",
+      "unit_price": "0",
+      "amount": "0",
+      "vat_rate": null
+    },
+    {
+      "description": "TEH KOTAK",
+      "quantity": "1",
+      "unit_price": "5000",
+      "amount": "5000",
+      "vat_rate": null
+    }
+  ],
+  "totals": {
+    "subtotal": "24500",
+    "vat_total": "0",
+    "grand_total": "24500"
+  },
+  "_source": "cord-v2",
+  "_image_id": 61,
+  "_eval_fields": [
+    "line_items",
+    "totals"
+  ]
+}
