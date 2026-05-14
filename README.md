@@ -5,21 +5,31 @@ Pipeline for extracting structured data from PDF docs
 **Stack:** FastAPI · arq · LangChain LCEL · Postgres/pgvector · MinIO · Redis · Docker  
 **LLM:** Any lightweight multimodal, I tested with`google/gemini-3.1-flash-lite`
 
-## Eval metrics (CORD dataset, 20 docs)
+## Eval metrics
+
+Dataset: [Voxel51 high-quality-invoice-images-for-ocr](https://huggingface.co/datasets/Voxel51/high-quality-invoice-images-for-ocr) — 1 489 synthetic annotated invoices (English, JPEG → PDF).
+
+> Baseline on CORD receipts dataset available in `evals/reports/baseline.json`.
 
 | Field | F1 |
 |---|---|
-| line_items / description | 0.78 |
-| line_items / quantity | **0.83** |
-| line_items / unit_price | 0.56 |
-| line_items / amount | 0.61 |
-| totals / subtotal | **0.85** |
-| totals / vat_total | **0.85** |
-| totals / grand_total | 0.75 |
-| **Macro F1** | **0.75** |
+| header / invoice_number | — |
+| header / issue_date | — |
+| header / seller_name | — |
+| header / buyer_name | — |
+| line_items / description | — |
+| line_items / quantity | — |
+| line_items / unit_price | — |
+| line_items / amount | — |
+| totals / subtotal | — |
+| totals / vat_total | — |
+| totals / grand_total | — |
+| **Macro F1** | **—** |
 
-Success rate: **90%** (18/20 extracted; 3 flagged `needs_review`)  
-Run: `python -m evals.run_eval` — cached, ~1 min on 20 docs.
+_Run `python scripts/prepare_voxel51_dataset.py` then `python -m evals.run_eval` to populate._
+
+Prepare dataset: `python scripts/prepare_voxel51_dataset.py [--limit N]`  
+Run evals: `python -m evals.run_eval` — uses `.eval_cache.json`, ~1 min per 20 docs.
 
 ## Architecture
 

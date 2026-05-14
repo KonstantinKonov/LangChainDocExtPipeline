@@ -39,7 +39,7 @@ from src.extraction.retriever import embed_text
 from src.extraction.validators import validate_invoice
 from evals.metrics import aggregate
 
-CORD_DIR = Path(__file__).parent.parent / "data" / "cord"
+VOXEL51_DIR = Path(__file__).parent.parent / "data" / "voxel51"
 REPORTS_DIR = Path(__file__).parent / "reports"
 REPORTS_DIR.mkdir(exist_ok=True)
 CACHE_FILE = Path(__file__).parent / ".eval_cache.json"
@@ -117,9 +117,9 @@ class InMemoryEmbeddingStore:
 # ---------------------------------------------------------------------------
 
 def load_dataset(limit: int | None) -> list[dict]:
-    """Return list of {pdf_path, gt, id} dicts for all usable CORD samples."""
-    gt_dir = CORD_DIR / "ground_truth"
-    pdf_dir = CORD_DIR / "pdfs"
+    """Return list of {pdf_path, gt, id} dicts for all usable Voxel51 samples."""
+    gt_dir = VOXEL51_DIR / "ground_truth"
+    pdf_dir = VOXEL51_DIR / "pdfs"
 
     samples = []
     for gt_file in sorted(gt_dir.glob("*.json")):
@@ -274,6 +274,20 @@ def _format_markdown(report_dict: dict, timestamp: str) -> str:
         f"| Extracted | {r['n_success']} ({r['success_rate']*100:.1f}%) |",
         f"| Needs review | {r['n_needs_review']} |",
         f"| **Macro F1** | **{r['macro_f1']:.4f}** |",
+    ]
+
+    if r.get("header"):
+        lines += [
+            "",
+            "### Header",
+            "",
+            "| Field | Precision | Recall | F1 |",
+            "|---|---|---|---|",
+        ]
+        for fname, m in r["header"].items():
+            lines.append(f"| {fname} | {m['precision']:.4f} | {m['recall']:.4f} | {m['f1']:.4f} |")
+
+    lines += [
         "",
         "### Line items",
         "",
@@ -317,6 +331,7 @@ def _delta_markdown(current: dict, baseline: dict) -> str:
                 f"| {section}/{fname} | {b_f1:.4f} | {c_f1:.4f} | {sign}{delta:.4f} |"
             )
 
+    rows("header")
     rows("line_items")
     rows("totals")
 
@@ -342,7 +357,7 @@ async def main(
     use_cache: bool,
     use_few_shot: bool,
 ) -> None:
-    print(f"Loading dataset from {CORD_DIR} ...", flush=True)
+    print(f"Loading dataset from {VOXEL51_DIR} ...", flush=True)
     samples = load_dataset(limit)
     print(f"  {len(samples)} samples loaded", flush=True)
 

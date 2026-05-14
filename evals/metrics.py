@@ -1,6 +1,7 @@
 """
 Field-level evaluation metrics for invoice extraction.
 
+Header: per-field fuzzy/exact match for invoice_number, issue_date, seller_name, buyer_name.
 Line items: Hungarian matching on description similarity, then per-field comparison.
 Totals: per-field numeric comparison with 1% relative tolerance.
 Aggregation: micro precision/recall/F1 across all documents.
@@ -8,6 +9,7 @@ Aggregation: micro precision/recall/F1 across all documents.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from datetime import date
 from decimal import Decimal, InvalidOperation
 from typing import Any
 
@@ -15,7 +17,7 @@ import Levenshtein
 import numpy as np
 from scipy.optimize import linear_sum_assignment
 
-from src.domain.schemas import Invoice, InvoiceTotals, LineItem
+from src.domain.schemas import Invoice, InvoiceHeader, InvoiceTotals, LineItem
 
 FUZZY_THRESHOLD = 0.85
 NUMERIC_REL_TOL = Decimal("0.01")  # 1% relative tolerance
@@ -46,7 +48,53 @@ def _decimal_close(a: Decimal | None, b: Decimal | None) -> bool:
     return abs(a - b) / abs(b) <= NUMERIC_REL_TOL
 
 
+def _parse_date(v: Any) -> date | None:
+    if v is None:
+        return None
+    if isinstance(v, date):
+        return v
+    from datetime import datetime
+    for fmt in ("%Y-%m-%d", "%m/%d/%Y", "%d/%m/%Y"):
+        try:
+            return datetime.strptime(str(v).strip(), fmt).date()
+        except ValueError:
+            continue
+    return None
+
+
 # --- Per-document comparisons ---
+
+
+@dataclass
+class HeaderResult:
+    """Per-field match flags for one document's header."""
+    invoice_number: bool = False
+    issue_date: bool = False
+    seller_name: bool = False
+    buyer_name: bool = False
+
+
+def compare_header(pred: InvoiceHeader, gt: dict) -> HeaderResult:
+    result = HeaderResult()
+
+    gt_inv_num = gt.get("invoice_number")
+    if gt_inv_num and pred.invoice_number:
+        result.invoice_number = (
+            _ratio(pred.invoice_number, gt_inv_num) >= FUZZY_THRESHOLD
+        )
+
+    gt_date = _parse_date(gt.get("issue_date"))
+    result.issue_date = (pred.issue_date == gt_date) if gt_date else False
+
+    gt_seller = gt.get("seller_name")
+    if gt_seller and pred.seller_name:
+        result.seller_name = _ratio(pred.seller_name, gt_seller) >= FUZZY_THRESHOLD
+
+    gt_buyer = gt.get("buyer_name")
+    if gt_buyer and pred.buyer_name:
+        result.buyer_name = _ratio(pred.buyer_name, gt_buyer) >= FUZZY_THRESHOLD
+
+    return result
 
 @dataclass
 class LineItemsResult:
@@ -131,6 +179,7 @@ class EvalReport:
     n_total: int
     n_success: int      # extraction succeeded (no exception)
     n_needs_review: int
+    header: dict[str, FieldMetric] = field(default_factory=dict)
     line_items: dict[str, FieldMetric] = field(default_factory=dict)
     totals: dict[str, FieldMetric] = field(default_factory=dict)
     macro_f1: float = 0.0
@@ -141,6 +190,7 @@ class EvalReport:
             "n_success": self.n_success,
             "n_needs_review": self.n_needs_review,
             "success_rate": round(self.n_success / self.n_total, 4) if self.n_total else 0,
+            "header": {k: vars(v) for k, v in self.header.items()},
             "line_items": {k: vars(v) for k, v in self.line_items.items()},
             "totals": {k: vars(v) for k, v in self.totals.items()},
             "macro_f1": self.macro_f1,
@@ -163,6 +213,11 @@ def aggregate(
         if r["invoice"] is not None and r["invoice"].needs_review_reasons
     )
 
+    # Accumulators for header fields (accuracy = TP / n_docs with GT value present)
+    hdr_fields = ("invoice_number", "issue_date", "seller_name", "buyer_name")
+    hdr_tp: dict[str, int] = {f: 0 for f in hdr_fields}
+    hdr_n: dict[str, int] = {f: 0 for f in hdr_fields}  # docs where GT field is non-null
+
     # Accumulators for line items (micro)
     li_tp: dict[str, int] = {f: 0 for f in ("description", "quantity", "unit_price", "amount")}
     total_n_pred_li = total_n_gt_li = 0
@@ -176,6 +231,16 @@ def aggregate(
         invoice: Invoice | None = r["invoice"]
         eval_fields: list[str] = gt.get("_eval_fields", [])
 
+        # --- header ---
+        if "header" in eval_fields and gt.get("header"):
+            gt_hdr = gt["header"]
+            for f in hdr_fields:
+                if gt_hdr.get(f) is not None:
+                    hdr_n[f] += 1
+                    if invoice is not None:
+                        hdr_res = compare_header(invoice.header, gt_hdr)
+                        hdr_tp[f] += int(getattr(hdr_res, f))
+
         # --- line items ---
         if "line_items" in eval_fields:
             gt_items = gt.get("line_items") or []
@@ -186,9 +251,7 @@ def aggregate(
                 total_n_pred_li += li_res.n_pred
                 for f in li_tp:
                     li_tp[f] += getattr(li_res, f)
-            else:
-                # extraction failed → all GT items are FN, zero predictions
-                pass  # total_n_pred_li stays same, GT items already added
+            # extraction failed → GT items are FN, total_n_pred_li unchanged
 
         # --- totals ---
         if "totals" in eval_fields and gt.get("totals"):
@@ -198,6 +261,11 @@ def aggregate(
                 for f in tot_tp:
                     tot_tp[f] += int(getattr(tot_res, f))
 
+    hdr_metrics = {
+        f: FieldMetric.from_counts(hdr_tp[f], hdr_n[f], hdr_n[f])
+        for f in hdr_fields
+        if hdr_n[f] > 0
+    }
     li_metrics = {
         f: FieldMetric.from_counts(li_tp[f], total_n_pred_li, total_n_gt_li)
         for f in li_tp
@@ -207,13 +275,18 @@ def aggregate(
         for f in tot_tp
     }
 
-    all_f1 = [m.f1 for m in li_metrics.values()] + [m.f1 for m in tot_metrics.values()]
+    all_f1 = (
+        [m.f1 for m in hdr_metrics.values()]
+        + [m.f1 for m in li_metrics.values()]
+        + [m.f1 for m in tot_metrics.values()]
+    )
     macro_f1 = round(sum(all_f1) / len(all_f1), 4) if all_f1 else 0.0
 
     return EvalReport(
         n_total=n_total,
         n_success=n_success,
         n_needs_review=n_needs_review,
+        header=hdr_metrics,
         line_items=li_metrics,
         totals=tot_metrics,
         macro_f1=macro_f1,
